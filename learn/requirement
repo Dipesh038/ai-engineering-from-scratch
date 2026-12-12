@@ -1,0 +1,4 @@
+git push origin main
+git checkout <Branch-name>
+git clone 
+git branch -D <branch-name>
